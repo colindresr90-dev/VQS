@@ -1,0 +1,6 @@
+{
+  "name": "Villas y Quintas de San Luis",
+  "description": "Lote 10x20 con vista al Valle y Sierra de Apaneca. Futuro Ciudad Calderas, Santa Ana Oeste, El Salvador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
